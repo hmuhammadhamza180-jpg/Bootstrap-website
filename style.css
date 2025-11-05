@@ -1,0 +1,221 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Header setion start  */
+.dropdown-item:hover {
+    background-color: #28AE60;
+    text-decoration: underline;
+}
+
+/* Portfolio main image   */
+.banner-image {
+    width: 100%;
+    background-image: url(" https://preview.colorlib.com/theme/busicol/img/banner/banner2.png.webp ");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+/* about us section image  */
+.about-banner-image {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.5),   /* top dark overlay */
+        rgba(0, 0, 0, 0.5)    /* bottom dark overlay */
+      ),
+      url("https://preview.colorlib.com/theme/busicol/img/banner/bradcam_1.png.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+/* services section image  */
+.services-image-banner {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.5),   /* top dark overlay */
+        rgba(0, 0, 0, 0.5)    /* bottom dark overlay */
+      ),
+      url("https://preview.colorlib.com/theme/busicol/img/banner/bradcam_2.png.webp");
+    background-size: cover;
+    background-position: center;
+}
+
+ /* Contact page image  */
+.contact-banner-image {
+   width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.5),   /* top dark overlay */
+        rgba(0, 0, 0, 0.5)    /* bottom dark overlay */
+      ),
+      url("https://preview.colorlib.com/theme/busicol/img/banner/bradcam_4.png.webp");
+    background-size: cover;
+    background-position: center;
+    
+}
+
+
+
+.text-hero {
+    /* border: 1px solid black; */
+    width: 50%;
+    margin-top: 200px;
+}
+@media (max-width:890px){
+.text-hero {
+    /* border: 1px solid black; */
+    width: 80%;
+    margin-top: 50px;
+}
+    
+}
+#btn, #text-btn {
+  white-space: nowrap;
+  padding: 8px 16px;
+  font-size: 16px;
+}
+
+
+.d-flex button {
+    letter-spacing: 3px;
+}
+#btn {
+    background-color: #28AE60;
+}
+#text-btn:hover {
+    transition: all .5s ease;
+    background-color:#28AE60;
+}
+
+/* Service section start  */
+.mb-50 {
+    margin-bottom: 50px;
+}
+.service1{
+    background-image: url("https://preview.colorlib.com/theme/busicol/img/about/1.png.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    cursor: pointer;
+}
+
+.service2 {
+    background-image: url("https://preview.colorlib.com/theme/busicol/img/about/2.png.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    cursor: pointer;
+}
+.service3 {
+    background-image: url("https://preview.colorlib.com/theme/busicol/img/about/3.png.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 300px;
+    cursor: pointer;
+}
+.service-img {
+    padding-top: 90px;
+}
+
+.hidden {
+    transform: translateY(40%);
+    top: 0;
+    /* padding: 12px 0; */
+    background-color: #28AE60;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: all .65s;
+
+
+}
+
+.service:hover .hidden {
+    opacity: 100%;
+    top: 0;
+    transform: translateY(0);
+}
+
+/* services card section classes end  */
+
+.amazing {
+
+    background-color: #28AE60;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0%;
+    transform: translateX(-100%); 
+    transition: all .5s ease-in; 
+}
+
+.img-hover:hover .amazing{
+    opacity: 70%;
+    transform: translateX(0%);
+    /* cursor: pointer; */
+
+}
+/* background image with the cards  */
+
+.cards-image {
+ width: 100%;
+    background-image: url("https://preview.colorlib.com/theme/busicol/img/banner/about_bg.png.webp");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    /* min-height: 80vh; */
+}
+#cards-lol {
+    width: 100%;
+    min-height:80vh;
+    
+}
+.margin-top {
+    margin: 130px 0;
+}
+.cards:hover {
+    transition: all .7s ease;
+    background-color: #28AE60;
+    cursor: pointer;
+}
+
+.bg-color {
+
+    width: 100%;
+    min-height: 70vh;
+    background-color: #28AE60;
+    
+}
+.footer {
+
+    width: 100%;
+    min-height: 400px; 
+    background-color: black; 
+}
+.footer-links {
+       text-decoration: none;
+       color: white;
+       
+}
+
+                      
+
+.text-whit {
+
+    color: white;
+}
+.text-whit:hover {
+    transition: all .2s ease-in;
+    color: #28AE60;
+}
